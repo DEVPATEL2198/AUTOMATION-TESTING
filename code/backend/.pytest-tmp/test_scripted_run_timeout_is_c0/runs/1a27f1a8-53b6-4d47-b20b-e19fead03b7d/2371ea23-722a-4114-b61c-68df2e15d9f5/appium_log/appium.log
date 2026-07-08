@@ -1,0 +1,4 @@
+[Appium] Session created
+[Appium] Entry command: pytest tests/timeout.py
+[Appium] Package: com.example.app
+[Appium] Failure: The scripted run exceeded the hard timeout of 45 seconds.

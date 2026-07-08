@@ -1,0 +1,3 @@
+I/ActivityManager: Starting scripted test session
+I/QualityForge: Executing pytest tests/timeout.py
+E/QualityForge: The scripted run exceeded the hard timeout of 45 seconds.

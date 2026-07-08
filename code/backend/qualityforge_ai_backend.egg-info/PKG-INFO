@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: qualityforge-ai-backend
+Version: 0.1.0
+Summary: Backend API for QualityForge AI
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi<0.117,>=0.116
+Requires-Dist: uvicorn[standard]<0.36,>=0.35
+Requires-Dist: sqlalchemy<2.1,>=2.0.42
+Requires-Dist: alembic<1.17,>=1.16.4
+Requires-Dist: psycopg[binary]<3.3,>=3.2.9
+Requires-Dist: python-multipart<0.0.21,>=0.0.20
+Requires-Dist: python-jose[cryptography]<3.4,>=3.3.0
+Requires-Dist: argon2-cffi<24,>=23.1.0
+Requires-Dist: email-validator<3,>=2.2.0
+Requires-Dist: redis<6.3,>=6.2.0
+Provides-Extra: dev
+Requires-Dist: httpx<0.29,>=0.28.1; extra == "dev"
+Requires-Dist: pytest<8.5,>=8.4.1; extra == "dev"
+
+# Backend
+
+Phase 1 backend scope:
+
+- JWT auth with refresh token rotation
+- organizations and RBAC
+- append-only audit logs
+- secure mobile-build upload validation
+- testable tenant isolation primitives
+
+The next backend phase should add Redis-backed async orchestration and Appium worker integration without entangling the existing API modules.

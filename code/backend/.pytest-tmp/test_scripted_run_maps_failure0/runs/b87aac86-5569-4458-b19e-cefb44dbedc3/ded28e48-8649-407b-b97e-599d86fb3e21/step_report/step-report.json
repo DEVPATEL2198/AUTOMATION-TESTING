@@ -1,0 +1,31 @@
+{
+  "build_package_name": "com.example.app",
+  "entry_command": "pytest tests/script.py",
+  "requested_duration_seconds": 6,
+  "step_results": [
+    {
+      "index": 1,
+      "name": "Step 1",
+      "status": "passed",
+      "screenshot_file": "final-state.png"
+    },
+    {
+      "index": 2,
+      "name": "Step 2",
+      "status": "passed",
+      "screenshot_file": "final-state.png"
+    },
+    {
+      "index": 3,
+      "name": "Step 3",
+      "status": "passed",
+      "screenshot_file": "final-state.png"
+    },
+    {
+      "index": 4,
+      "name": "Step 4",
+      "status": "failed",
+      "screenshot_file": "final-state.png"
+    }
+  ]
+}

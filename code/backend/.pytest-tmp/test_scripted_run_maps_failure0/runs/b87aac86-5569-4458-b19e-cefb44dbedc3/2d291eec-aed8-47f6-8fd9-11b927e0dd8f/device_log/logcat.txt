@@ -1,0 +1,3 @@
+I/ActivityManager: Starting scripted test session
+I/QualityForge: Executing pytest tests/script.py
+E/QualityForge: The scripted test failed because the test code or assertions were invalid.

@@ -1,0 +1,3 @@
+I/ActivityManager: Starting scripted test session
+I/QualityForge: Executing pytest tests/script.py
+E/QualityForge: The emulator or Appium infrastructure failed during execution.

@@ -1,0 +1,2 @@
+Simulated screen recording placeholder.
+Replace this artifact with adb screenrecord output in the real executor.

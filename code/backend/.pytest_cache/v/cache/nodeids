@@ -1,0 +1,13 @@
+[
+  "tests/test_access_control.py::test_cross_org_access_is_denied",
+  "tests/test_access_control.py::test_only_expected_roles_pass_rbac_check",
+  "tests/test_access_control.py::test_qa_viewer_cannot_upload_builds",
+  "tests/test_auth_service.py::test_signup_persists_org_membership_and_refresh_token",
+  "tests/test_build_validation.py::test_apk_missing_signature_is_rejected",
+  "tests/test_build_validation.py::test_malware_gate_rejects_eicar_marker",
+  "tests/test_build_validation.py::test_valid_apk_passes_structural_checks",
+  "tests/test_build_validation.py::test_valid_ipa_extracts_bundle_metadata",
+  "tests/test_test_run_service.py::test_scripted_run_completes_and_persists_phase2_artifacts",
+  "tests/test_test_run_service.py::test_scripted_run_maps_failures_to_exact_supported_categories",
+  "tests/test_test_run_service.py::test_scripted_run_timeout_is_categorized_as_infra_error"
+]

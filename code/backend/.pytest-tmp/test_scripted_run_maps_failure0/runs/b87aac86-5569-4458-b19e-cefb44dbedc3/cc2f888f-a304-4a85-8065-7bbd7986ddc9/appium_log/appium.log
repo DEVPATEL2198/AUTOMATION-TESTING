@@ -1,0 +1,4 @@
+[Appium] Session created
+[Appium] Entry command: pytest tests/script.py
+[Appium] Package: com.example.app
+[Appium] Failure: The AUT crashed during the scripted test flow.

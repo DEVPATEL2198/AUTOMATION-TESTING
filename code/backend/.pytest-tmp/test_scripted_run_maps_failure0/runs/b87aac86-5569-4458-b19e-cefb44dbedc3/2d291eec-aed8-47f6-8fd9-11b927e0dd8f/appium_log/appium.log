@@ -1,0 +1,4 @@
+[Appium] Session created
+[Appium] Entry command: pytest tests/script.py
+[Appium] Package: com.example.app
+[Appium] Failure: The scripted test failed because the test code or assertions were invalid.

@@ -1,0 +1,14 @@
+fastapi<0.117,>=0.116
+uvicorn[standard]<0.36,>=0.35
+sqlalchemy<2.1,>=2.0.42
+alembic<1.17,>=1.16.4
+psycopg[binary]<3.3,>=3.2.9
+python-multipart<0.0.21,>=0.0.20
+python-jose[cryptography]<3.4,>=3.3.0
+argon2-cffi<24,>=23.1.0
+email-validator<3,>=2.2.0
+redis<6.3,>=6.2.0
+
+[dev]
+httpx<0.29,>=0.28.1
+pytest<8.5,>=8.4.1

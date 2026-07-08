@@ -1,0 +1,4 @@
+[Appium] Session created
+[Appium] Entry command: pytest tests/smoke.py
+[Appium] Package: com.example.app
+[Appium] Finished without failures
